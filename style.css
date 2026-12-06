@@ -324,7 +324,7 @@ img { display: block; max-width: 100%; height: auto; }
 
 .stats-bar__icon svg { width: 32px; height: 32px; }
 
-.stats-bar__text h3 {
+.stats-bar__text .stats-bar__title {
   font-family: "DM Sans", sans-serif;
   font-size: 16px;
   font-weight: 400;
@@ -396,8 +396,8 @@ img { display: block; max-width: 100%; height: auto; }
 
 .ateliers-teaser__cards {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1.2rem;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1rem;
 }
 
 .teaser-card {
@@ -446,7 +446,7 @@ img { display: block; max-width: 100%; height: auto; }
 .teaser-card__label span:not(.teaser-card__arrow) {
   display: block;
   font-size: 0.7rem;
-  color: #6f6f6f;
+  color: #616161;
   margin-top: 0.15rem;
 }
 
@@ -779,6 +779,7 @@ img { display: block; max-width: 100%; height: auto; }
 .animate--delay-1 { transition-delay: 0.1s; }
 .animate--delay-2 { transition-delay: 0.2s; }
 .animate--delay-3 { transition-delay: 0.3s; }
+.animate--delay-4 { transition-delay: 0.4s; }
 
 /* ─────────────────────────────────────────
    LIGHTBOX
@@ -1013,7 +1014,11 @@ img { display: block; max-width: 100%; height: auto; }
 .legal__inner p { margin: 0 0 1rem; }
 .legal__inner ul { margin: 0 0 1.2rem; padding-left: 1.3rem; }
 .legal__inner li { margin-bottom: 0.4rem; }
-.legal__inner a { color: var(--green-mid); }
+.legal__inner a {
+  color: var(--green-mid);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
 .legal__updated {
   font-size: 0.78rem;
   opacity: 0.8;
@@ -1022,7 +1027,7 @@ img { display: block; max-width: 100%; height: auto; }
 
 .footer__area {
   font-size: 0.72rem;
-  opacity: 0.6;
+  opacity: 0.72;
   letter-spacing: 0.08em;
   margin-top: 0.9rem;
 }
@@ -1034,24 +1039,28 @@ img { display: block; max-width: 100%; height: auto; }
 }
 .footer__contact a {
   color: var(--text-light);
-  text-decoration: none;
-  border-bottom: 1px solid rgba(255,255,255,0.35);
-  padding-bottom: 2px;
+  display: inline-block;
+  padding: 5px 6px;
+  text-decoration: underline;
+  text-decoration-color: rgba(255,255,255,0.35);
+  text-underline-offset: 3px;
 }
-.footer__contact a:hover { border-bottom-color: rgba(255,255,255,0.9); }
+.footer__contact a:hover { text-decoration-color: rgba(255,255,255,0.9); }
 
 .footer__legal {
   font-size: 0.72rem;
-  opacity: 0.65;
-  margin-top: 0.35rem;
+  opacity: 0.75;
+  margin-top: 0.5rem;
 }
 .footer__legal a {
   color: var(--text-light);
-  text-decoration: none;
-  border-bottom: 1px solid rgba(255,255,255,0.3);
-  padding-bottom: 1px;
+  display: inline-block;
+  padding: 5px 6px;
+  text-decoration: underline;
+  text-decoration-color: rgba(255,255,255,0.3);
+  text-underline-offset: 3px;
 }
-.footer__legal a:hover { opacity: 1; border-bottom-color: rgba(255,255,255,0.8); }
+.footer__legal a:hover { text-decoration-color: rgba(255,255,255,0.8); }
 .footer__legal span { margin: 0 0.5rem; opacity: 0.5; }
 
 @media (max-width: 700px) {
@@ -1139,3 +1148,147 @@ img { display: block; max-width: 100%; height: auto; }
 
 .hero--home,
 .cta-section { border-radius: 0; }
+
+/* ─────────────────────────────────────────
+   VIDÉO DE PRÉSENTATION
+───────────────────────────────────────── */
+.video-presentation {
+  background: var(--cream-dark);
+  padding: 5.5rem 0;
+}
+
+.video-presentation__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 348px) minmax(0, 520px);
+  gap: 3.5rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.video-presentation__player { position: relative; }
+
+/* cadre décoré, dans le même esprit que les rangées d'ateliers */
+.video-frame { position: relative; padding: 14px 0 0 14px; }
+
+.video-frame__offset {
+  position: absolute;
+  top: 0; left: 0;
+  width: 62%; height: 46%;
+  background: rgba(46, 83, 57, 0.28);
+  border-radius: 6px;
+  z-index: 0;
+}
+
+.video-frame__media {
+  position: relative;
+  z-index: 1;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #000;
+  line-height: 0;
+  box-shadow: 0 18px 40px rgba(20, 40, 25, 0.22);
+}
+
+.video-frame__media video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
+}
+
+/* bouton de lecture : visible seulement si le JS a pris la main */
+.video-frame__play { display: none; }
+
+.video-frame.js .video-frame__play {
+  display: flex;
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  width: 100%;
+  border: 0;
+  cursor: pointer;
+  background: linear-gradient(to bottom, rgba(20,34,22,0.12) 0%, rgba(20,34,22,0.42) 100%);
+  transition: opacity 0.35s ease, background 0.35s ease;
+}
+
+.video-frame__play-icon {
+  display: grid;
+  place-items: center;
+  width: 68px; height: 68px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--green-dark);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+.video-frame__play-icon svg { width: 28px; height: 28px; margin-left: 3px; }
+
+.video-frame__play-text {
+  font-family: var(--font-sans);
+  font-size: 0.66rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #fff;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.5);
+}
+
+.video-frame.js .video-frame__play:hover .video-frame__play-icon,
+.video-frame.js .video-frame__play:focus-visible .video-frame__play-icon {
+  transform: scale(1.08);
+  background: #fff;
+}
+.video-frame.js .video-frame__play:focus-visible {
+  outline: 3px solid var(--green-dark);
+  outline-offset: 3px;
+}
+
+.video-frame.is-playing .video-frame__play {
+  opacity: 0;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .video-frame__play,
+  .video-frame__play-icon { transition: none; }
+}
+
+.video-presentation__text h2 {
+  font-family: var(--font-title);
+  font-size: clamp(2rem, 3.2vw, 2.6rem);
+  font-weight: 400;
+  line-height: 1.22;
+  color: var(--text-dark);
+  margin: 0.5rem 0 1.2rem;
+}
+
+.video-presentation__text h2 em {
+  display: block;
+  font-style: italic;
+  color: var(--green-dark);
+}
+
+.video-presentation__text p {
+  font-size: 0.95rem;
+  line-height: 1.85;
+  color: #555;
+  font-weight: 300;
+  margin-bottom: 1.8rem;
+  max-width: 460px;
+}
+
+@media (max-width: 900px) {
+  .video-presentation { padding: 3.5rem 0; }
+  .video-presentation__grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    justify-items: center;
+    text-align: center;
+  }
+  .video-presentation__player { max-width: 330px; }
+  .video-presentation__text p { margin-left: auto; margin-right: auto; }
+}

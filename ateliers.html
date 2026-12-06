@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ateliers floraux et végétaux à Strasbourg | Thérapeïa</title>
-  <meta name="description" content="Quatre ateliers végétaux à Plobsheim et Strasbourg : portrait chinois, autoportrait floral, couronne de fleurs séchées, jardin d'intérieur. 2h, 55 €." />
+  <meta name="description" content="Cinq ateliers végétaux à Plobsheim et Strasbourg : portrait chinois, autoportrait floral, couronnes de fleurs et de l'Avent, jardin d'intérieur. 2h, 60 €." />
   <link rel="canonical" href="https://therapeiaa.fr/ateliers.html" />
 
   <link rel="icon" type="image/png" href="favicon.png" />
@@ -14,14 +14,14 @@
   <meta property="og:site_name" content="Thérapeïa" />
   <meta property="og:locale" content="fr_FR" />
   <meta property="og:title" content="Ateliers floraux et végétaux à Strasbourg | Thérapeïa" />
-  <meta property="og:description" content="Quatre ateliers végétaux à Strasbourg : portrait chinois, autoportrait floral, couronne de fleurs séchées, jardin d'intérieur. 2h, matériel fourni, 55 €." />
+  <meta property="og:description" content="Cinq ateliers végétaux à Strasbourg : portrait chinois, autoportrait floral, couronnes de fleurs et de l'Avent, jardin d'intérieur. 2h, matériel fourni, 60 €." />
   <meta property="og:url" content="https://therapeiaa.fr/ateliers.html" />
   <meta property="og:image" content="https://therapeiaa.fr/images/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Ateliers floraux et végétaux à Strasbourg | Thérapeïa" />
-  <meta name="twitter:description" content="Quatre ateliers végétaux à Strasbourg : portrait chinois, autoportrait floral, couronne de fleurs séchées, jardin d'intérieur. 2h, matériel fourni, 55 €." />
+  <meta name="twitter:description" content="Cinq ateliers végétaux à Strasbourg : portrait chinois, autoportrait floral, couronnes de fleurs et de l'Avent, jardin d'intérieur. 2h, matériel fourni, 60 €." />
   <meta name="twitter:image" content="https://therapeiaa.fr/images/og-image.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -46,11 +46,13 @@
           <a href="ateliers.html" class="active">LES ATELIERS</a>
           <a href="reserver.html" class="btn-nav">RÉSERVER</a>
         </nav>
-      <button class="navbar__burger" aria-label="Menu">
+      <button type="button" class="navbar__burger" aria-label="Menu">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
+
+  <main id="contenu">
 
   <!-- HERO ATELIERS -->
   <section class="page-hero">
@@ -72,12 +74,12 @@
           <div class="atelier-row__img-wrap">
             <div class="atelier-row__offset"></div>
             <div class="atelier-row__img">
-              <img src="images/atelier-portrait-chinois.webp" alt="Portrait Chinois" style="object-position: center 40%;" width="900" height="1200" loading="lazy" />
+              <img src="images/atelier-portrait-chinois.webp" srcset="images/small/atelier-portrait-chinois.webp 480w, images/medium/atelier-portrait-chinois.webp 700w, images/atelier-portrait-chinois.webp 900w" sizes="(max-width: 900px) 90vw, 43vw" alt="Portrait Chinois" style="object-position: center 40%;" width="900" height="1200" loading="lazy" />
             </div>
           </div>
           <div class="atelier-row__body">
-            <span class="atelier-row__num">01</span>
-            <h3>Portrait Chinois</h3>
+            <span class="atelier-row__num" aria-hidden="true">01</span>
+            <h2>Portrait Chinois</h2>
             <p>Réalisez avec les végétaux et accessoires à disposition une composition qui prend en compte les éléments du portrait chinois — couleur, forme, texture, odeur.</p>
             <a href="atelier-portrait-chinois.html" class="btn-atelier">Découvrir l'atelier <span aria-hidden="true">→</span></a>
           </div>
@@ -87,12 +89,12 @@
           <div class="atelier-row__img-wrap">
             <div class="atelier-row__offset"></div>
             <div class="atelier-row__img">
-              <img src="images/atelier-autoportrait-floral.webp" alt="Autoportrait Floral" style="object-position: center 15%;" width="900" height="878" loading="lazy" />
+              <img src="images/atelier-autoportrait-floral-2.webp" srcset="images/small/atelier-autoportrait-floral-2.webp 480w, images/medium/atelier-autoportrait-floral-2.webp 700w, images/atelier-autoportrait-floral-2.webp 900w" sizes="(max-width: 900px) 90vw, 43vw" alt="Autoportrait Floral" style="object-position: center 40%;" width="900" height="1200" loading="lazy" />
             </div>
           </div>
           <div class="atelier-row__body">
-            <span class="atelier-row__num">02</span>
-            <h3>Autoportrait Floral</h3>
+            <span class="atelier-row__num" aria-hidden="true">02</span>
+            <h2>Autoportrait Floral</h2>
             <p>Travail introspectif consistant à créer un bouquet qui reflète vos éléments personnels significatifs selon les fleurs, leurs couleurs et significations.</p>
             <a href="atelier-autoportrait-floral.html" class="btn-atelier">Découvrir l'atelier <span aria-hidden="true">→</span></a>
           </div>
@@ -102,12 +104,12 @@
           <div class="atelier-row__img-wrap">
             <div class="atelier-row__offset"></div>
             <div class="atelier-row__img">
-              <img src="images/atelier-jardin-interieur.webp" alt="Jardin d'Intérieur" style="object-position: center 60%;" width="900" height="1093" loading="lazy" />
+              <img src="images/atelier-jardin-interieur.webp" srcset="images/small/atelier-jardin-interieur.webp 480w, images/medium/atelier-jardin-interieur.webp 700w, images/atelier-jardin-interieur.webp 900w" sizes="(max-width: 900px) 90vw, 43vw" alt="Jardin d'Intérieur" style="object-position: center 60%;" width="900" height="1093" loading="lazy" />
             </div>
           </div>
           <div class="atelier-row__body">
-            <span class="atelier-row__num">03</span>
-            <h3>Jardin d'Intérieur</h3>
+            <span class="atelier-row__num" aria-hidden="true">03</span>
+            <h2>Jardin d'Intérieur</h2>
             <p>Créer son jardin d'intérieur en se mettant au contact de la terre, en prenant le temps de ressentir les textures et en laissant émerger sa créativité.</p>
             <a href="atelier-jardin-interieur.html" class="btn-atelier">Découvrir l'atelier <span aria-hidden="true">→</span></a>
           </div>
@@ -117,14 +119,29 @@
           <div class="atelier-row__img-wrap">
             <div class="atelier-row__offset"></div>
             <div class="atelier-row__img">
-              <img src="images/atelier-couronne-fleurs.webp" alt="Couronne de Fleurs Séchées" style="object-position: center 48%;" width="900" height="1200" loading="lazy" />
+              <img src="images/atelier-couronne-fleurs.webp" srcset="images/small/atelier-couronne-fleurs.webp 480w, images/medium/atelier-couronne-fleurs.webp 700w, images/atelier-couronne-fleurs.webp 900w" sizes="(max-width: 900px) 90vw, 43vw" alt="Couronne de Fleurs Séchées" style="object-position: center 48%;" width="900" height="1200" loading="lazy" />
             </div>
           </div>
           <div class="atelier-row__body">
-            <span class="atelier-row__num">04</span>
-            <h3>Couronne de Fleurs Séchées</h3>
+            <span class="atelier-row__num" aria-hidden="true">04</span>
+            <h2>Couronne de Fleurs Séchées</h2>
             <p>À partir de fleurs séchées variées, réaliser une couronne unique, reflet de votre univers et de votre sensibilité.</p>
             <a href="atelier-couronne-fleurs.html" class="btn-atelier">Découvrir l'atelier <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="atelier-row animate">
+          <div class="atelier-row__img-wrap">
+            <div class="atelier-row__offset"></div>
+            <div class="atelier-row__img">
+              <img src="images/atelier-couronne-avent.webp" srcset="images/small/atelier-couronne-avent.webp 480w, images/medium/atelier-couronne-avent.webp 700w, images/atelier-couronne-avent.webp 900w" sizes="(max-width: 900px) 90vw, 43vw" alt="Couronne de l'Avent" style="object-position: center 45%;" width="900" height="1200" loading="lazy" />
+            </div>
+          </div>
+          <div class="atelier-row__body">
+            <span class="atelier-row__num" aria-hidden="true">05</span>
+            <h2>Couronne de l'Avent</h2>
+            <p>Créez votre couronne de l'Avent à partir de végétaux de saison et d'éléments naturels, pour ralentir à l'approche des fêtes et savourer l'instant présent.</p>
+            <a href="atelier-couronne-avent.html" class="btn-atelier">Découvrir l'atelier <span aria-hidden="true">→</span></a>
           </div>
         </article>
 
@@ -156,6 +173,8 @@
   </section>
 
   <!-- FOOTER -->
+  </main>
+
   <footer class="footer">
     <div class="footer__wave">
       <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
@@ -173,7 +192,7 @@
       </div>
       <p class="footer__copy">© 2026 Thérapeïa – Tous droits réservés</p>
       <p class="footer__area">Plobsheim · Strasbourg et Eurométropole</p>
-      <p class="footer__contact"><a href="tel:+33672815176">06 72 81 51 76</a></p>
+      <p class="footer__contact"><a href="tel:+33672815176">06&nbsp;72&nbsp;81&nbsp;51&nbsp;76</a></p>
       <p class="footer__legal">
         <a href="politique-confidentialite.html">Politique de confidentialité</a>
       </p>

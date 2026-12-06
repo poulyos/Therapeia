@@ -83,6 +83,18 @@
     ]
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "name": "Thérapeïa – vidéo de présentation d'un atelier",
+    "description": "Présentation d'un atelier de créativité végétale Thérapeïa : création d'une couronne de l'Avent à partir de végétaux de saison.",
+    "thumbnailUrl": "https://therapeiaa.fr/images/video-presentation-poster.webp",
+    "contentUrl": "https://therapeiaa.fr/video/presentation-therapeia.mp4",
+    "uploadDate": "2026-12-06",
+    "duration": "PT34S"
+  }
+  </script>
 </head>
 <body>
 
@@ -99,11 +111,13 @@
         <a href="ateliers.html">LES ATELIERS</a>
         <a href="reserver.html" class="btn-nav">RÉSERVER</a>
       </nav>
-      <button class="navbar__burger" aria-label="Menu">
+      <button type="button" class="navbar__burger" aria-label="Menu">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
+
+  <main id="contenu">
 
   <!-- ───────── HERO ───────── -->
   <section class="hero hero--home">
@@ -125,7 +139,7 @@
           </svg>
         </div>
         <div class="stats-bar__text">
-          <h3>Créativité &amp; bien-être</h3>
+          <p class="stats-bar__title">Créativité &amp; bien-être</p>
           <p>Stimulez votre imagination et apaisez votre esprit.</p>
         </div>
       </div>
@@ -137,7 +151,7 @@
           </svg>
         </div>
         <div class="stats-bar__text">
-          <h3>Activité manuelle</h3>
+          <p class="stats-bar__title">Activité manuelle</p>
           <p>Des ateliers accessibles à tous, sans prérequis.</p>
         </div>
       </div>
@@ -149,7 +163,7 @@
           </svg>
         </div>
         <div class="stats-bar__text">
-          <h3>Moments de partage</h3>
+          <p class="stats-bar__title">Moments de partage</p>
           <p>Vivez une expérience conviviale et inspirante.</p>
         </div>
       </div>
@@ -161,7 +175,7 @@
           </svg>
         </div>
         <div class="stats-bar__text">
-          <h3>Produits de qualité</h3>
+          <p class="stats-bar__title">Produits de qualité</p>
           <p>Des matériaux sélectionnés avec soin et passion.</p>
         </div>
       </div>
@@ -184,7 +198,7 @@
 
         <a href="atelier-couronne-fleurs.html" class="teaser-card animate">
           <div class="teaser-card__img">
-            <img src="images/atelier-couronne-fleurs.webp" alt="Couronne de Fleurs Séchées" width="900" height="1200" loading="lazy" />
+            <img src="images/atelier-couronne-fleurs.webp" srcset="images/small/atelier-couronne-fleurs.webp 480w, images/medium/atelier-couronne-fleurs.webp 700w, images/atelier-couronne-fleurs.webp 900w" sizes="(max-width: 700px) 90vw, (max-width: 900px) 44vw, 190px" alt="Couronne de Fleurs Séchées" width="900" height="1200" loading="lazy" />
           </div>
           <div class="teaser-card__label">
             <div>
@@ -197,7 +211,7 @@
 
         <a href="atelier-jardin-interieur.html" class="teaser-card animate animate--delay-1">
           <div class="teaser-card__img">
-            <img src="images/atelier-jardin-interieur.webp" alt="Jardin d'Intérieur" width="900" height="1093" loading="lazy" />
+            <img src="images/atelier-jardin-interieur.webp" srcset="images/small/atelier-jardin-interieur.webp 480w, images/medium/atelier-jardin-interieur.webp 700w, images/atelier-jardin-interieur.webp 900w" sizes="(max-width: 700px) 90vw, (max-width: 900px) 44vw, 190px" alt="Jardin d'Intérieur" width="900" height="1093" loading="lazy" />
           </div>
           <div class="teaser-card__label">
             <div>
@@ -210,7 +224,7 @@
 
         <a href="atelier-autoportrait-floral.html" class="teaser-card animate animate--delay-2">
           <div class="teaser-card__img">
-            <img src="images/atelier-autoportrait-floral.webp" alt="Autoportrait Floral" width="900" height="878" loading="lazy" />
+            <img src="images/atelier-autoportrait-floral-2.webp" srcset="images/small/atelier-autoportrait-floral-2.webp 480w, images/medium/atelier-autoportrait-floral-2.webp 700w, images/atelier-autoportrait-floral-2.webp 900w" sizes="(max-width: 700px) 90vw, (max-width: 900px) 44vw, 190px" alt="Autoportrait Floral" width="900" height="1200" loading="lazy" />
           </div>
           <div class="teaser-card__label">
             <div>
@@ -223,7 +237,7 @@
 
         <a href="atelier-portrait-chinois.html" class="teaser-card animate animate--delay-3">
           <div class="teaser-card__img">
-            <img src="images/atelier-portrait-chinois.webp" alt="Portrait Chinois Végétal" width="900" height="1200" loading="lazy" />
+            <img src="images/atelier-portrait-chinois.webp" srcset="images/small/atelier-portrait-chinois.webp 480w, images/medium/atelier-portrait-chinois.webp 700w, images/atelier-portrait-chinois.webp 900w" sizes="(max-width: 700px) 90vw, (max-width: 900px) 44vw, 190px" alt="Portrait Chinois Végétal" width="900" height="1200" loading="lazy" />
           </div>
           <div class="teaser-card__label">
             <div>
@@ -234,9 +248,54 @@
           </div>
         </a>
 
+        <a href="atelier-couronne-avent.html" class="teaser-card animate animate--delay-4">
+          <div class="teaser-card__img">
+            <img src="images/atelier-couronne-avent.webp" srcset="images/small/atelier-couronne-avent.webp 480w, images/medium/atelier-couronne-avent.webp 700w, images/atelier-couronne-avent.webp 900w" sizes="(max-width: 700px) 90vw, (max-width: 900px) 44vw, 190px" alt="Couronne de l'Avent" width="900" height="1200" loading="lazy" />
+          </div>
+          <div class="teaser-card__label">
+            <div>
+              <h3>Couronne de l'Avent</h3>
+              <span>Atelier de saison</span>
+            </div>
+            <span class="teaser-card__arrow">→</span>
+          </div>
+        </a>
+
       </div>
     </div>
   </section>
+
+  <!-- ───────── VIDÉO DE PRÉSENTATION ───────── -->
+  <section class="video-presentation" id="video">
+    <div class="container video-presentation__grid">
+      <div class="video-presentation__player animate">
+        <div class="video-frame">
+          <span class="video-frame__offset" aria-hidden="true"></span>
+          <div class="video-frame__media">
+            <video controls playsinline preload="none" width="720" height="1280"
+                   poster="images/video-presentation-poster.webp">
+              <source src="video/presentation-therapeia.mp4" type="video/mp4" />
+              <p>Votre navigateur ne permet pas de lire cette vidéo.
+                <a href="video/presentation-therapeia.mp4">Télécharger la vidéo de présentation</a>.</p>
+            </video>
+            <button class="video-frame__play" type="button" aria-label="Lire la vidéo de présentation">
+              <span class="video-frame__play-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 6.5v11l9-5.5-9-5.5Z"/></svg>
+              </span>
+              <span class="video-frame__play-text">Voir la vidéo</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="video-presentation__text animate animate--delay-1">
+        <span class="section-eyebrow">En vidéo</span>
+        <h2>Découvrir un atelier<em>de l'intérieur</em></h2>
+        <p>Quelques minutes pour voir à quoi ressemble un atelier Thérapeïa : les gestes, les végétaux de saison et l'ambiance d'un moment créatif à partager.</p>
+        <a href="reserver.html" class="btn-primary-green">Réserver un atelier →</a>
+      </div>
+    </div>
+  </section>
+
 
   <!-- ───────── CTA ───────── -->
   <section class="cta-section">
@@ -256,7 +315,7 @@
   <section class="apropos-wrap">
   <div class="apropos animate">
     <div class="apropos__img">
-      <img src="images/notre-histoire-teaser.webp" alt="Thérapeïa" width="900" height="1200" loading="lazy" />
+      <img src="images/notre-histoire-teaser.webp" srcset="images/small/notre-histoire-teaser.webp 480w, images/medium/notre-histoire-teaser.webp 700w, images/notre-histoire-teaser.webp 900w" sizes="(max-width: 900px) 90vw, 450px" alt="Thérapeïa" width="900" height="1200" loading="lazy" />
     </div>
     <div class="apropos__text">
       <span class="section-eyebrow">Mon histoire</span>
@@ -287,6 +346,8 @@
   </section>
 
   <!-- ───────── FOOTER ───────── -->
+  </main>
+
   <footer class="footer footer--home">
     <div class="footer__dip">
       <svg viewBox="0 0 1440 24" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
@@ -304,7 +365,7 @@
       </div>
       <p class="footer__copy">© 2026 Thérapeïa – Tous droits réservés</p>
       <p class="footer__area">Plobsheim · Strasbourg et Eurométropole</p>
-      <p class="footer__contact"><a href="tel:+33672815176">06 72 81 51 76</a></p>
+      <p class="footer__contact"><a href="tel:+33672815176">06&nbsp;72&nbsp;81&nbsp;51&nbsp;76</a></p>
       <p class="footer__legal">
         <a href="politique-confidentialite.html">Politique de confidentialité</a>
       </p>

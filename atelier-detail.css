@@ -23,7 +23,7 @@
   font-size: 0.7rem;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  opacity: 0.55;
+  opacity: 0.68;
   margin-bottom: 0.8rem;
   font-family: var(--font-sans);
 }
@@ -103,7 +103,7 @@
   font-size: 0.63rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  opacity: 0.55;
+  opacity: 0.68;
   font-family: var(--font-sans);
 }
 
@@ -162,6 +162,10 @@
   max-width: 1100px;
   margin: 0 auto;
 }
+
+/* galeries de 3 ou 5 photos */
+.atelier-gallery--3 { grid-template-columns: repeat(3, 1fr); }
+.atelier-gallery--5 { grid-template-columns: repeat(5, 1fr); }
 
 .atelier-gallery__item {
   aspect-ratio: 1 / 1;

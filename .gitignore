@@ -1,0 +1,12 @@
+# Fichiers sources (photos et vidéos d'origine) : ne jamais déployer.
+# Les originaux sont conservés hors du site, dans D:\therapeia-sources
+_sources/
+images/swisstransfer_*/
+images/swisstransfer_*.zip
+*.mov
+*.MOV
+
+# Système
+Thumbs.db
+desktop.ini
+.DS_Store

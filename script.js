@@ -78,9 +78,9 @@ function initLightbox(containerSelector) {
   lb.className = 'lightbox';
   lb.innerHTML = `
     <div class="lightbox__backdrop"></div>
-    <button class="lightbox__close" aria-label="Fermer">✕</button>
-    <button class="lightbox__prev" aria-label="Précédent">&#8249;</button>
-    <button class="lightbox__next" aria-label="Suivant">&#8250;</button>
+    <button type="button" class="lightbox__close" aria-label="Fermer">✕</button>
+    <button type="button" class="lightbox__prev" aria-label="Précédent">&#8249;</button>
+    <button type="button" class="lightbox__next" aria-label="Suivant">&#8250;</button>
     <div class="lightbox__img-wrap">
       <img class="lightbox__img" src="" alt="" />
     </div>
@@ -149,3 +149,25 @@ if (seancePrivee && seanceGroupe && groupeField) {
   seanceGroupe.addEventListener('change', toggleGroupe);
   toggleGroupe();
 }
+
+// ── LECTEUR VIDÉO DE PRÉSENTATION ──
+// Sans JS, la vidéo garde les contrôles natifs : on ne prend la main que si
+// le script tourne (classe « js »), pour afficher une affiche propre avec
+// un bouton de lecture, et ne révéler les contrôles qu'au démarrage.
+document.querySelectorAll('.video-frame').forEach(frame => {
+  const video = frame.querySelector('video');
+  const bouton = frame.querySelector('.video-frame__play');
+  if (!video || !bouton) return;
+
+  frame.classList.add('js');
+  video.removeAttribute('controls');
+
+  bouton.addEventListener('click', () => {
+    video.setAttribute('controls', '');
+    frame.classList.add('is-playing');
+    video.play();
+  });
+
+  video.addEventListener('play', () => frame.classList.add('is-playing'));
+  video.addEventListener('ended', () => frame.classList.remove('is-playing'));
+});

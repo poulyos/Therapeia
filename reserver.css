@@ -138,7 +138,7 @@
   font-weight: 600;
   text-transform: uppercase;
   margin-bottom: 1rem;
-  opacity: 0.8;
+  opacity: 0.95;
   position: relative;
 }
 
@@ -183,13 +183,16 @@
   gap: 0.4rem;
 }
 
-.form-group label {
+.form-group label,
+.form-group .form-label {
   font-size: 0.78rem;
   font-weight: 500;
   color: var(--green-dark);
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
+
+.form-group .form-label { display: block; }
 
 .form-group input,
 .form-group select,
@@ -220,7 +223,7 @@
 .char-counter {
   align-self: flex-end;
   font-size: 0.72rem;
-  color: #6f6f6f;
+  color: #616161;
   letter-spacing: 0.04em;
 }
 
@@ -248,7 +251,7 @@
 
 .reserver-form__note {
   font-size: 0.8rem;
-  color: #6f6f6f;
+  color: #616161;
   font-weight: 300;
 }
 
@@ -277,7 +280,7 @@
 /* ── INPUT READONLY ── */
 .input-readonly {
   background: var(--cream-dark) !important;
-  color: #6f6f6f !important;
+  color: #616161 !important;
   cursor: default;
 }
 
@@ -330,7 +333,7 @@
 
 .radio-sub {
   font-size: 0.75rem;
-  color: #6f6f6f;
+  color: #616161;
   font-weight: 300;
 }
 

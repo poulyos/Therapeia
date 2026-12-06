@@ -46,11 +46,13 @@
           <a href="ateliers.html">LES ATELIERS</a>
           <a href="reserver.html" class="btn-nav">RÉSERVER</a>
         </nav>
-      <button class="navbar__burger" aria-label="Menu">
+      <button type="button" class="navbar__burger" aria-label="Menu">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
+
+  <main id="contenu">
 
   <!-- PRÉSENTATION -->
   <section class="presentation">
@@ -65,7 +67,7 @@
       </div>
       <div class="presentation__img-wrap">
         <div class="presentation__img">
-          <img src="images/atelier-autoportrait-floral.webp" alt="Agathe" width="900" height="878" loading="lazy" />
+          <img src="images/atelier-autoportrait-floral.webp" srcset="images/small/atelier-autoportrait-floral.webp 480w, images/medium/atelier-autoportrait-floral.webp 700w, images/atelier-autoportrait-floral.webp 900w" sizes="(max-width: 900px) 90vw, 450px" alt="Agathe Laurent, fondatrice de Thérapeïa" width="900" height="878" loading="lazy" />
         </div>
         <div class="badge-circle presentation__badge">
           <span>Créer</span>
@@ -96,24 +98,24 @@
       </div>
 
       <div class="realisations__filters">
-        <button class="filter-pill active" data-filter="all">Tous</button>
-        <button class="filter-pill" data-filter="bouquets">Bouquets</button>
-        <button class="filter-pill" data-filter="compositions">Compositions</button>
-        <button class="filter-pill" data-filter="evenements">Événements</button>
-        <button class="filter-pill" data-filter="ateliers">Ateliers</button>
-        <button class="filter-pill" data-filter="decorations">Décorations</button>
-        <button class="filter-pill" data-filter="accessoires">Accessoires</button>
+        <button type="button" class="filter-pill active" data-filter="all">Tous</button>
+        <button type="button" class="filter-pill" data-filter="bouquets">Bouquets</button>
+        <button type="button" class="filter-pill" data-filter="compositions">Compositions</button>
+        <button type="button" class="filter-pill" data-filter="evenements">Événements</button>
+        <button type="button" class="filter-pill" data-filter="ateliers">Ateliers</button>
+        <button type="button" class="filter-pill" data-filter="decorations">Décorations</button>
+        <button type="button" class="filter-pill" data-filter="accessoires">Accessoires</button>
       </div>
 
       <div class="realisations__grid" id="realisations-grid">
-        <div class="real-img" data-category="bouquets"><img src="images/realisation-1.webp" alt="Réalisation" width="900" height="1200" loading="lazy" /></div>
-        <div class="real-img" data-category="decorations"><img src="images/realisation-2.webp" alt="Réalisation" width="900" height="1200" loading="lazy" /></div>
-        <div class="real-img" data-category="bouquets"><img src="images/realisation-3.webp" alt="Réalisation" width="900" height="1200" loading="lazy" /></div>
-        <div class="real-img" data-category="compositions"><img src="images/realisation-4.webp" alt="Réalisation" width="900" height="1119" loading="lazy" /></div>
-        <div class="real-img" data-category="compositions"><img src="images/realisation-5.webp" alt="Réalisation" width="900" height="1200" loading="lazy" /></div>
-        <div class="real-img" data-category="evenements"><img src="images/realisation-6.webp" alt="Réalisation" width="900" height="675" loading="lazy" /></div>
-        <div class="real-img" data-category="accessoires"><img src="images/realisation-7.webp" alt="Réalisation" width="900" height="1199" loading="lazy" /></div>
-        <div class="real-img" data-category="evenements"><img src="images/realisation-8.webp" alt="Réalisation" width="900" height="1350" loading="lazy" /></div>
+        <div class="real-img" data-category="bouquets"><img src="images/realisation-1.webp" srcset="images/small/realisation-1.webp 480w, images/medium/realisation-1.webp 700w, images/realisation-1.webp 900w" sizes="(max-width: 700px) 90vw, (max-width: 900px) 44vw, 315px" alt="Bouquet d'amaryllis blanches et d'eucalyptus dans un vase en terre cuite" width="900" height="1200" loading="lazy" /></div>
+        <div class="real-img" data-category="decorations"><img src="images/realisation-2.webp" srcset="images/small/realisation-2.webp 480w, images/medium/realisation-2.webp 700w, images/realisation-2.webp 900w" sizes="(max-width: 700px) 90vw, (max-width: 900px) 44vw, 315px" alt="Composition de fleurs séchées sous cloche en verre" width="900" height="1200" loading="lazy" /></div>
+        <div class="real-img" data-category="bouquets"><img src="images/realisation-3.webp" srcset="images/small/realisation-3.webp 480w, images/medium/realisation-3.webp 700w, images/realisation-3.webp 900w" sizes="(max-width: 700px) 90vw, (max-width: 900px) 44vw, 315px" alt="Bouquet champêtre aux tons violets et roses devant un tas de bois" width="900" height="1200" loading="lazy" /></div>
+        <div class="real-img" data-category="compositions"><img src="images/realisation-4.webp" srcset="images/small/realisation-4.webp 480w, images/medium/realisation-4.webp 700w, images/realisation-4.webp 900w" sizes="(max-width: 700px) 90vw, (max-width: 900px) 44vw, 315px" alt="Bouquet de tournesols et de fleurs blanches dans un vase en verre" width="900" height="1119" loading="lazy" /></div>
+        <div class="real-img" data-category="compositions"><img src="images/realisation-5.webp" srcset="images/small/realisation-5.webp 480w, images/medium/realisation-5.webp 700w, images/realisation-5.webp 900w" sizes="(max-width: 700px) 90vw, (max-width: 900px) 44vw, 315px" alt="Compositions printanières de jonquilles et de fleurs colorées en pot" width="900" height="1200" loading="lazy" /></div>
+        <div class="real-img" data-category="evenements"><img src="images/realisation-6.webp" srcset="images/small/realisation-6.webp 480w, images/medium/realisation-6.webp 700w, images/realisation-6.webp 900w" sizes="(max-width: 700px) 90vw, (max-width: 900px) 44vw, 315px" alt="Couronne de fleurs portée lors d'une cérémonie de mariage" width="900" height="675" loading="lazy" /></div>
+        <div class="real-img" data-category="accessoires"><img src="images/realisation-7.webp" srcset="images/small/realisation-7.webp 480w, images/medium/realisation-7.webp 700w, images/realisation-7.webp 900w" sizes="(max-width: 700px) 90vw, (max-width: 900px) 44vw, 315px" alt="Barrette de fleurs séchées orangées dans une coiffure" width="900" height="1199" loading="lazy" /></div>
+        <div class="real-img" data-category="evenements"><img src="images/realisation-8.webp" srcset="images/small/realisation-8.webp 480w, images/medium/realisation-8.webp 700w, images/realisation-8.webp 900w" sizes="(max-width: 700px) 90vw, (max-width: 900px) 44vw, 315px" alt="Bouquet de mariée en roses pâles et fleurs séchées" width="900" height="1350" loading="lazy" /></div>
       </div>
     </div>
   </section>
@@ -177,6 +179,8 @@
   </section>
 
   <!-- FOOTER -->
+  </main>
+
   <footer class="footer">
     <div class="footer__wave">
       <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
@@ -194,7 +198,7 @@
       </div>
       <p class="footer__copy">© 2026 Thérapeïa – Tous droits réservés</p>
       <p class="footer__area">Plobsheim · Strasbourg et Eurométropole</p>
-      <p class="footer__contact"><a href="tel:+33672815176">06 72 81 51 76</a></p>
+      <p class="footer__contact"><a href="tel:+33672815176">06&nbsp;72&nbsp;81&nbsp;51&nbsp;76</a></p>
       <p class="footer__legal">
         <a href="politique-confidentialite.html">Politique de confidentialité</a>
       </p>
